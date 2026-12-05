@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Business Reports style chart of period-on-period change in sales, traffic and advertising, Sep to Oct 2026 against Jul to Aug 2026">
+<rect width="1600" height="900" fill="#f2f4f8"/>
+<rect width="1600" height="72" fill="#232f3e"/>
+<rect x="230" y="25" width="26" height="3.5" rx="1.5" fill="#fff"/>
+<rect x="230" y="34" width="26" height="3.5" rx="1.5" fill="#fff"/>
+<rect x="230" y="43" width="26" height="3.5" rx="1.5" fill="#fff"/>
+<text x="276" y="46" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#fff" text-anchor="start">Business Reports</text>
+<rect x="1140" y="18" width="230" height="36" rx="18" fill="#37475a"/>
+<text x="1255" y="43" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#fff" text-anchor="middle">Mainly ratios · no names</text>
+<text x="230" y="118" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#007185" text-anchor="start">Sales and Traffic  ›  Sep–Oct 2026 vs Jul–Aug 2026</text>
+<text x="230" y="166" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="38" font-weight="700" fill="#0f1111" text-anchor="start">Two-month performance review</text>
+<rect x="230.0" y="192" width="271.5" height="128" rx="8" fill="#fff" stroke="#d5d9d9"/>
+<rect x="230.0" y="192" width="271.5" height="6" rx="3" fill="#146eb4"/>
+<text x="250.0" y="236" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#565959" text-anchor="start">Ordered sales YoY</text>
+<text x="250.0" y="292" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="40" font-weight="700" fill="#0f1111" text-anchor="start">+19.5%</text>
+<rect x="519.5" y="192" width="271.5" height="128" rx="8" fill="#fff" stroke="#d5d9d9"/>
+<rect x="519.5" y="192" width="271.5" height="6" rx="3" fill="#ff9900"/>
+<text x="539.5" y="236" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#565959" text-anchor="start">ROAS</text>
+<text x="539.5" y="292" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="35" font-weight="700" fill="#0f1111" text-anchor="start">4.53 → 4.60</text>
+<rect x="809.0" y="192" width="271.5" height="128" rx="8" fill="#fff" stroke="#d5d9d9"/>
+<rect x="809.0" y="192" width="271.5" height="6" rx="3" fill="#007185"/>
+<text x="829.0" y="236" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#565959" text-anchor="start">Ad share of sales</text>
+<text x="829.0" y="292" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="35" font-weight="700" fill="#0f1111" text-anchor="start">39% → 46%</text>
+<rect x="1098.5" y="192" width="271.5" height="128" rx="8" fill="#fff" stroke="#d5d9d9"/>
+<rect x="1098.5" y="192" width="271.5" height="6" rx="3" fill="#cc0c39"/>
+<text x="1118.5" y="236" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#565959" text-anchor="start">Units YoY</text>
+<text x="1118.5" y="292" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="40" font-weight="700" fill="#0f1111" text-anchor="start">−0.7%</text>
+<rect x="230" y="346" width="1140" height="494" rx="8" fill="#fff" stroke="#d5d9d9"/>
+<text x="258" y="392" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#0f1111" text-anchor="start">Change vs Jul–Aug 2026</text>
+<line x1="230" y1="414" x2="1370" y2="414" stroke="#d5d9d9"/>
+<line x1="560.0" y1="430" x2="560.0" y2="790" stroke="#eaeded"/>
+<text x="560.0" y="812" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#565959" text-anchor="middle">+0%</text>
+<line x1="793.3333333333333" y1="430" x2="793.3333333333333" y2="790" stroke="#eaeded"/>
+<text x="793.3333333333333" y="812" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#565959" text-anchor="middle">+10%</text>
+<line x1="1026.6666666666665" y1="430" x2="1026.6666666666665" y2="790" stroke="#eaeded"/>
+<text x="1026.6666666666665" y="812" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#565959" text-anchor="middle">+20%</text>
+<line x1="1260.0" y1="430" x2="1260.0" y2="790" stroke="#eaeded"/>
+<text x="1260.0" y="812" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#565959" text-anchor="middle">+30%</text>
+<text x="540" y="473" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#0f1111" text-anchor="end">Ad sales per day</text>
+<rect x="560" y="448" width="667.3" height="38" rx="4" fill="#ff9900"/>
+<text x="1239.3333333333335" y="475" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#0f1111" text-anchor="start">+28.6%</text>
+<text x="540" y="541" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#0f1111" text-anchor="end">Ad spend per day</text>
+<rect x="560" y="516" width="620.7" height="38" rx="4" fill="#ff9900"/>
+<text x="1192.6666666666665" y="543" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#0f1111" text-anchor="start">+26.6%</text>
+<text x="540" y="609" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#0f1111" text-anchor="end">Sessions</text>
+<rect x="560" y="584" width="238.0" height="38" rx="4" fill="#146eb4"/>
+<text x="810.0" y="611" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#0f1111" text-anchor="start">+10.2%</text>
+<text x="540" y="677" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#0f1111" text-anchor="end">Ordered sales</text>
+<rect x="560" y="652" width="189.0" height="38" rx="4" fill="#146eb4"/>
+<text x="761.0" y="679" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#0f1111" text-anchor="start">+8.1%</text>
+<text x="540" y="745" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#0f1111" text-anchor="end">Units ordered</text>
+<rect x="560" y="720" width="161.0" height="38" rx="4" fill="#146eb4"/>
+<text x="751.3333333333333" y="747" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#0f1111" text-anchor="start">+6.9%</text>
+<line x1="737.3" y1="430" x2="737.3" y2="790" stroke="#cc0c39" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="747.3333333333333" y="786" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#cc0c39" text-anchor="start">Ordered sales, same months 2025: +7.6%</text>
+<text x="230" y="874" font-family="'Amazon Ember',Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#565959" text-anchor="start">Illustration rebuilt from exported Amazon reports</text>
+</svg>

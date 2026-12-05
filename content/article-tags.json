@@ -1096,6 +1096,46 @@
         "consultoría política",
         "comunicación política"
       ]
+    },
+    "amazon-performance-review-sep-oct-2026": {
+      "en": [
+        "Amazon performance review",
+        "Business Reports",
+        "Sales and traffic",
+        "Year-over-year analysis",
+        "Seasonality",
+        "Conversion rate",
+        "Average selling price",
+        "Amazon PPC",
+        "ROAS",
+        "ACoS",
+        "TACoS",
+        "Ad share of sales",
+        "Out of stock",
+        "Account Health",
+        "Amazon B2B",
+        "Automotive parts",
+        "Revolution Supply"
+      ],
+      "es": [
+        "Revisión de rendimiento en Amazon",
+        "Business Reports",
+        "Ventas y tráfico",
+        "Análisis interanual",
+        "Estacionalidad",
+        "Tasa de conversión",
+        "Precio medio de venta",
+        "Amazon PPC",
+        "ROAS",
+        "ACoS",
+        "TACoS",
+        "Participación publicitaria en ventas",
+        "Falta de stock",
+        "Account Health",
+        "Amazon B2B",
+        "Autopartes",
+        "Revolution Supply"
+      ]
     }
   },
   "software": {
@@ -1147,6 +1187,10 @@
       "HTML",
       "CSS",
       "JavaScript"
+    ],
+    "amazon-performance-review-sep-oct-2026": [
+      "Seller Central Business Reports",
+      "Excel Online"
     ]
   }
 }

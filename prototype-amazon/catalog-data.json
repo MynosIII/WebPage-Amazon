@@ -3644,6 +3644,94 @@
     ]
   },
   {
+    "title": "Un crecimiento que acompañó la temporada: revisión de dos meses en Amazon",
+    "description": "Las ventas subieron 8,1% y quedaron 19,5% por encima del año anterior, mientras la publicidad creció 27% por día con un ROAS estable de 4,60. Los hallazgos útiles estaban debajo: crecimiento por precio, conversión más baja y más dependencia de la publicidad.",
+    "keywords": "Revisión de rendimiento en Amazon, Business Reports, Ventas y tráfico, Análisis interanual, Estacionalidad, Tasa de conversión, Precio medio de venta, Amazon PPC, ROAS, ACoS, TACoS, Participación publicitaria en ventas, Falta de stock, Account Health, Amazon B2B, Autopartes, Revolution Supply, Amazon Seller Central, Seller Central Business Reports, Amazon Ads, Excel, Excel Online",
+    "lang": "es",
+    "url": "amazon-performance-review-sep-oct-2026-es.html",
+    "staticArticle": true,
+    "categories": [
+      "articles",
+      "ecommerce"
+    ],
+    "image": "assets/project-articles/performance-review-sep-oct.svg",
+    "mediaFit": "cover",
+    "toolLogos": [
+      {
+        "key": "amazon-ads",
+        "name": "Amazon Ads",
+        "asset": "amazon-ads.svg",
+        "aliases": [
+          "Amazon Ads",
+          "Amazon Advertising",
+          "Amazon PPC"
+        ]
+      },
+      {
+        "key": "amazon-seller-central",
+        "name": "Amazon Seller Central",
+        "asset": "amazon-seller-central.svg",
+        "aliases": [
+          "Amazon Seller Central",
+          "Seller Central"
+        ]
+      },
+      {
+        "key": "excel",
+        "name": "Excel",
+        "asset": "excel.svg",
+        "aliases": [
+          "Excel",
+          "Microsoft Excel"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Growth that matched the season: a two-month Amazon review",
+    "description": "Sales rose 8.1% and stayed 19.5% above last year while ads scaled 27% per day at a steady 4.60 ROAS. The useful findings sat underneath: price-led growth, softer conversion and rising paid dependence.",
+    "keywords": "Amazon performance review, Business Reports, Sales and traffic, Year-over-year analysis, Seasonality, Conversion rate, Average selling price, Amazon PPC, ROAS, ACoS, TACoS, Ad share of sales, Out of stock, Account Health, Amazon B2B, Automotive parts, Revolution Supply, Amazon Seller Central, Seller Central Business Reports, Amazon Ads, Excel, Excel Online",
+    "lang": "en",
+    "url": "amazon-performance-review-sep-oct-2026-en.html",
+    "staticArticle": true,
+    "categories": [
+      "articles",
+      "ecommerce"
+    ],
+    "image": "assets/project-articles/performance-review-sep-oct.svg",
+    "mediaFit": "cover",
+    "toolLogos": [
+      {
+        "key": "amazon-ads",
+        "name": "Amazon Ads",
+        "asset": "amazon-ads.svg",
+        "aliases": [
+          "Amazon Ads",
+          "Amazon Advertising",
+          "Amazon PPC"
+        ]
+      },
+      {
+        "key": "amazon-seller-central",
+        "name": "Amazon Seller Central",
+        "asset": "amazon-seller-central.svg",
+        "aliases": [
+          "Amazon Seller Central",
+          "Seller Central"
+        ]
+      },
+      {
+        "key": "excel",
+        "name": "Excel",
+        "asset": "excel.svg",
+        "aliases": [
+          "Excel",
+          "Microsoft Excel"
+        ]
+      }
+    ]
+  },
+  {
     "title": "¿Particular o taller? Estimar la parte B2B en Amazon con evidencia imperfecta",
     "description": "La planificación suponía que la mitad de los compradores de Amazon eran talleres. Seis fuentes indirectas, de Brand Analytics a las búsquedas, apuntan a una base mayoritariamente de particulares con un nicho real de talleres en piezas puntuales.",
     "keywords": "Investigación de clientes, B2B vs B2C, Amazon Business, Segmentación de clientes, Brand Analytics, Demografía, Análisis de canasta, Tasa de recompra, Search Query Performance, Triangulación de evidencia, Investigación de personas, Válvulas TPMS, Separadores de rueda, Tuercas de rueda, Mercado de autopartes, Revolution Supply, Amazon Seller Central, Brand Analytics, Search Query Performance, Business Reports, Amazon Business, Excel",

@@ -14,11 +14,12 @@ const staticArticles = new Set([
   'amazon-ppc-roas-banding-playbook.html',
   'amazon-ads-negatives-before-budget.html',
   'amazon-fitment-campaigns-roas.html',
+  'amazon-performance-review-sep-oct-2026.html',
   'amazon-conversion-promotions-a-plus.html',
   'amazon-diy-vs-shop-b2b-share.html'
 ]);
 const categories = key => {
-  if (/revolution-operacion-amazon|amazon-ppc-roas-banding-playbook|amazon-ads-negatives-before-budget|amazon-fitment-campaigns-roas|amazon-conversion-promotions-a-plus|amazon-diy-vs-shop-b2b-share/.test(key)) return ['articles', 'ecommerce'];
+  if (/revolution-operacion-amazon|amazon-ppc-roas-banding-playbook|amazon-ads-negatives-before-budget|amazon-fitment-campaigns-roas|amazon-performance-review-sep-oct-2026|amazon-conversion-promotions-a-plus|amazon-diy-vs-shop-b2b-share/.test(key)) return ['articles', 'ecommerce'];
   if (/oxi-contenido-y-analisis/.test(key)) return ['articles', 'creative'];
   if (/construccion-portfolio/.test(key)) return ['articles', 'other'];
   if (/^cases\//.test(key)) return ['articles', 'ecommerce', ...(/dayparting|market-share|search-query|voice-of/.test(key) ? ['bi'] : [])];
@@ -73,6 +74,7 @@ const explicitCovers = {
   'amazon-ppc-roas-banding-playbook.html': 'assets/project-articles/roas-banding-playbook.svg',
   'amazon-ads-negatives-before-budget.html': 'assets/project-articles/negatives-before-budget.svg',
   'amazon-fitment-campaigns-roas.html': 'assets/project-articles/fitment-campaigns-roas.svg',
+  'amazon-performance-review-sep-oct-2026.html': 'assets/project-articles/performance-review-sep-oct.svg',
   'amazon-conversion-promotions-a-plus.html': 'assets/project-articles/conversion-promotions.svg',
   'amazon-diy-vs-shop-b2b-share.html': 'assets/project-articles/diy-vs-shop.svg',
   'f1-predictor-walk-forward.html': 'assets/project-articles/f1-predictor-backtest.svg',
