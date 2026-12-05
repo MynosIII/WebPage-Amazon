@@ -1326,3 +1326,70 @@ html[data-theme="dark"] .process-row span { color: var(--orange); }
 .email-copy button:focus-visible { outline: 3px solid #f3a33a; outline-offset: 2px; }
 .direct-contact .email-copy, .contact-strip .email-copy { color: #fff; }
 .direct-contact .email-copy a, .contact-strip .email-copy a { color: #fff; }
+
+/* Live 3D studio (homepage) */
+.studio-3d {
+  display: grid;
+  grid-template-columns: minmax(300px, .78fr) minmax(0, 1.22fr);
+  margin-block: 0 clamp(3rem, 6vw, 5.4rem);
+  border: 1px solid var(--line);
+  background: var(--surface-strong);
+}
+.studio-3d__copy { display: flex; flex-direction: column; gap: .2rem; padding: clamp(1.5rem, 3.4vw, 3rem); border-right: 1px solid var(--line); }
+.studio-3d__copy h2 { margin: .2rem 0 .7rem; font-size: clamp(1.7rem, 2.8vw, 2.6rem); line-height: 1.04; letter-spacing: -.035em; }
+.studio-3d__copy > p:not(.path-label):not(.studio-3d__meta) { margin: 0 0 .75rem; color: var(--muted); font-size: 1rem; line-height: 1.55; }
+.studio-3d__controls { display: grid; gap: 1rem; margin-top: .8rem; }
+.studio-3d__group { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+.studio-3d__label { flex-basis: 100%; margin: 0; color: var(--muted); font: 700 .68rem var(--mono); letter-spacing: .07em; text-transform: uppercase; }
+.studio-3d button {
+  display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; padding: .45rem .8rem;
+  border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--text);
+  font: 700 .82rem var(--ui); cursor: pointer; transition: border-color 160ms ease, background 160ms ease, color 160ms ease;
+}
+.studio-3d button:hover { border-color: var(--orange-dark); }
+.studio-3d button[aria-pressed="true"] { border-color: var(--text); background: var(--text); color: var(--surface-strong); }
+.studio-3d button:focus-visible, .studio-3d__stage canvas:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.studio-3d__actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.studio-3d .studio-3d__primary { border-color: var(--orange); background: var(--orange); color: #131921; }
+.studio-3d .studio-3d__primary[aria-pressed="true"] { border-color: var(--orange-dark); background: var(--orange-dark); color: #fff; }
+.studio-3d__swatch { width: 14px; height: 14px; border: 1px solid rgba(0, 0, 0, .25); border-radius: 50%; }
+.studio-3d__swatch--chrome { background: linear-gradient(135deg, #fff, #9aa3ab 55%, #e9edf0); }
+.studio-3d__swatch--silver { background: linear-gradient(135deg, #f4f6f8, #b9c0c7); }
+.studio-3d__swatch--graphite { background: linear-gradient(135deg, #6b737b, #2d3238); }
+.studio-3d__swatch--black { background: linear-gradient(135deg, #3a3f45, #0d0e10); }
+.studio-3d__swatch--gold { background: linear-gradient(135deg, #f6dc9c, #b98a35); }
+.studio-3d__swatch--red { background: linear-gradient(135deg, #ef5a5f, #8d0e15); }
+.studio-3d__meta { margin: auto 0 0; padding-top: 1.1rem; color: var(--muted); font: 700 .7rem var(--mono); letter-spacing: .05em; text-transform: uppercase; }
+.studio-3d__stage {
+  position: relative; min-height: clamp(420px, 44vw, 620px); overflow: hidden;
+  background: radial-gradient(ellipse 70% 60% at 50% 42%, #ffffff 0%, #f3f5f6 55%, #e4e8eb 100%);
+}
+html[data-theme="dark"] .studio-3d__stage { background: radial-gradient(ellipse 70% 60% at 50% 42%, #2b3541 0%, #18212b 60%, #0f161e 100%); }
+.studio-3d__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 500ms ease; pointer-events: none; }
+.studio-3d__stage[data-state="ready"] .studio-3d__poster { opacity: 0; }
+html[data-theme="dark"] .studio-3d__poster { opacity: .9; mix-blend-mode: multiply; }
+html[data-theme="dark"] .studio-3d__stage[data-state="ready"] .studio-3d__poster { opacity: 0; }
+.studio-3d .studio-3d__load { position: absolute; top: 50%; left: 50%; display: none; transform: translate(-50%, -50%); border-color: var(--orange); background: var(--orange); color: #131921; box-shadow: 0 10px 30px rgba(19, 25, 33, .25); }
+.studio-3d__stage[data-state="on-request"] .studio-3d__load { display: inline-flex; }
+.studio-3d__stage[data-state="on-request"] .studio-3d__status { display: none; }
+.studio-3d__stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
+.studio-3d__stage canvas:active { cursor: grabbing; }
+.studio-3d__status, .studio-3d__hint, .studio-3d__fallback {
+  position: absolute; left: 50%; margin: 0; transform: translateX(-50%); color: var(--muted);
+  font: 700 .72rem var(--mono); letter-spacing: .04em; text-align: center; pointer-events: none; transition: opacity 400ms ease;
+}
+.studio-3d__status { top: 50%; }
+.studio-3d__hint { bottom: .9rem; padding: .3rem .7rem; border-radius: 999px; background: rgba(255, 255, 255, .78); white-space: nowrap; opacity: 0; }
+html[data-theme="dark"] .studio-3d__hint { background: rgba(17, 25, 35, .78); }
+.studio-3d__hint--touch { display: none; }
+@media (pointer: coarse) { .studio-3d__hint--pointer { display: none; } .studio-3d__hint--touch { display: block; } }
+.studio-3d__fallback { top: 50%; display: none; width: min(80%, 420px); }
+.studio-3d__stage[data-state="ready"] .studio-3d__status { opacity: 0; }
+.studio-3d__stage[data-state="ready"] .studio-3d__hint { opacity: .85; }
+.studio-3d__stage[data-state="unsupported"] .studio-3d__status { display: none; }
+.studio-3d__stage[data-state="unsupported"] .studio-3d__fallback { display: block; }
+@media (max-width: 900px) {
+  .studio-3d { grid-template-columns: 1fr; }
+  .studio-3d__copy { border-right: 0; border-bottom: 1px solid var(--line); }
+  .studio-3d__stage { order: -1; min-height: min(92vw, 460px); }
+}
