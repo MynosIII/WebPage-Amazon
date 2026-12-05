@@ -15,7 +15,7 @@
     if (started) return;
     started = true;
     stage.dataset.state = 'loading';
-    import('/prototype-amazon/studio-3d-scene.js?v=20261205a')
+    import('/prototype-amazon/studio-3d-scene.js?v=20261205b')
       .then(module => module.mountStudio(stage))
       .catch(error => { stage.dataset.state = 'error'; console.error('3D studio', error); });
   };

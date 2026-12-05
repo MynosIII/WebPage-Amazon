@@ -200,6 +200,13 @@ export function mountStudio(stage) {
   renderer.toneMappingExposure = 1.05;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  // Machines without a GPU (software WebGL) get a still, on-demand render so the page stays responsive.
+  const softwareGL = (() => {
+    const gl = renderer.getContext(), info = gl.getExtension('WEBGL_debug_renderer_info');
+    const name = info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : '';
+    return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(String(name));
+  })();
+  if (softwareGL) { renderer.setPixelRatio(1); renderer.shadowMap.enabled = false; }
 
   const scene = new THREE.Scene();
   const pmrem = new THREE.PMREMGenerator(renderer);
@@ -216,7 +223,7 @@ export function mountStudio(stage) {
   controls.maxDistance = 2.6;
   controls.maxPolarAngle = Math.PI * 0.56;
   controls.target.set(0, -0.01, 0.02);
-  controls.autoRotate = !reduceMotion;
+  controls.autoRotate = !reduceMotion && !softwareGL;
   controls.autoRotateSpeed = 0.9;
   controls.touches.ONE = THREE.TOUCH.ROTATE;
 
@@ -408,6 +415,18 @@ export function mountStudio(stage) {
 
   if (/[?&]studio-debug\b/.test(location.search)) window.__studio = { camera, controls, scene, requestRender };
   let lastStats = 0;
+  // If frames turn out too expensive on this device, drop to 1x pixels without shadows and stop the idle spin.
+  let slowFrames = 0, degraded = softwareGL, lastRendered = 0;
+  function watchFrameCost(ms) {
+    if (degraded) return;
+    slowFrames = ms > 45 ? slowFrames + 1 : Math.max(0, slowFrames - 1);
+    if (slowFrames < 8) return;
+    degraded = true;
+    renderer.setPixelRatio(1);
+    renderer.shadowMap.enabled = false;
+    controls.autoRotate = false;
+    resize();
+  }
   renderer.setAnimationLoop(now => {
     const dt = Math.min(0.05, (now - last) / 1000); last = now;
     if (!visible || document.hidden) return;
@@ -419,6 +438,8 @@ export function mountStudio(stage) {
     if (!dirty && !moving && ++idleFrames > 2) return;
     dirty = false;
     renderer.render(scene, camera);
+    if (lastRendered) watchFrameCost(now - lastRendered);
+    lastRendered = now;
     if (stats && now - lastStats > 500) {
       lastStats = now;
       const tris = renderer.info.render.triangles;
