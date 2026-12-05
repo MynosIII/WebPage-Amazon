@@ -65,7 +65,7 @@ test('English switch keeps the Amazon interface and routes to English content', 
   await page.locator('.locale').click();
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(page.locator('body')).not.toHaveClass(/source-page/);
-  await expect(page.locator('h1')).toHaveText('Data, media and content focused on profitability.');
+  await expect(page.locator('h1')).toHaveText('I grow Amazon accounts with data, advertising and content.');
   await expect(page.locator('.utility-nav')).toContainText('About');
   await expect(page.locator('.locale')).toHaveText('ES');
 

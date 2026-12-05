@@ -8,6 +8,24 @@
 
   const nav = document.querySelector('[data-global-nav]');
   if (!nav) return;
+
+  // Light/dark toggle shared with the hub pages (same "mg-theme" key).
+  const root = document.documentElement;
+  const isSpanish = (root.lang || 'es').toLowerCase().startsWith('es');
+  const themeButton = nav.querySelector('[data-theme-toggle]');
+  const syncTheme = () => {
+    if (!themeButton) return;
+    const dark = root.dataset.theme === 'dark';
+    themeButton.setAttribute('aria-pressed', String(dark));
+    const label = themeButton.querySelector('[data-theme-label]');
+    if (label) label.textContent = isSpanish ? (dark ? 'Modo claro' : 'Modo oscuro') : (dark ? 'Light mode' : 'Dark mode');
+  };
+  themeButton?.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('mg-theme', root.dataset.theme); } catch (error) { /* session-only */ }
+    syncTheme();
+  });
+  syncTheme();
   const button = nav.querySelector('[data-global-nav-toggle]');
   const menu = nav.querySelector('[data-global-nav-menu]');
   if (!button || !menu) return;
@@ -56,7 +74,7 @@
       return;
     }
     if (event.key !== 'Tab' || !menuOpen) return;
-    const focusable = [button, ...menu.querySelectorAll('a[href]:not([tabindex="-1"])')].filter((element) => element.getClientRects().length > 0);
+    const focusable = [button, ...menu.querySelectorAll('a[href]:not([tabindex="-1"]), button')].filter((element) => element.getClientRects().length > 0);
     const first = focusable[0];
     const last = focusable[focusable.length - 1];
     if (event.shiftKey && document.activeElement === first) {
