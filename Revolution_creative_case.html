@@ -36,7 +36,7 @@
   <style>
     .listing-case section { padding-top: 5rem; padding-bottom: 5rem; }
     .listing-case .page-hero { padding-top: 10rem; }
-    .eyebrow { color: var(--color-acento); text-transform: uppercase; font-size: .82rem; font-weight: 800; letter-spacing: .08em; margin-bottom: 1rem; }
+    .eyebrow { color: var(--color-acento); text-transform:none; font-size: .82rem; font-weight: 800; letter-spacing:0; margin-bottom: 1rem; }
     .kpi-summary, .process-explanation, .kpi-visual-plan, .principle-grid, .workflow-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
     .kpi-summary article, .process-explanation article, .kpi-visual-plan article, .principle-grid article, .workflow-steps article, .amazon-mockup, .chart-card { background: var(--color-superficie); border: 1px solid rgba(var(--color-acento-rgb), .18); border-radius: 8px; padding: 1.25rem; }
     .principle-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-content:start; }
@@ -95,14 +95,14 @@
     .ebc-copy-card p { margin:0; color:rgba(var(--st-ink-rgb), 0.78); font-size:.78rem; line-height:1.35; }
     .ebc-indexable { background:var(--st-bg); color:var(--color-texto); border-radius:6px; padding:1rem 1.1rem; border:1px solid rgba(var(--st-ink-rgb), 0.08); }
     .ebc-indexable h4 { margin:.2rem 0 .6rem; color:var(--color-texto); font-size:1rem; line-height:1.2; text-align:left; }
-    .ebc-indexable h5 { margin:.85rem 0 .35rem; color:var(--color-acento); font-size:.86rem; line-height:1.2; text-transform:uppercase; letter-spacing:.02em; }
+    .ebc-indexable h5 { margin:.85rem 0 .35rem; color:var(--color-acento); font-size:.86rem; line-height:1.2; text-transform:none; letter-spacing:0; }
     .ebc-indexable p { margin:.25rem 0; color:rgba(var(--st-ink-rgb), 0.76); font-size:.78rem; line-height:1.35; }
     .ebc-inline { display:grid; grid-template-columns: minmax(120px, 220px) minmax(0, 1fr); gap:1.25rem; align-items:center; background:var(--st-bg); color:var(--color-texto); border-radius:6px; padding:1rem 1.1rem; border:1px solid rgba(var(--st-ink-rgb), 0.08); }
     .ebc-inline img { width:100%; height:auto; border-radius:4px; border:0; background:#fff; }
     .ebc-inline h4 { margin:0 0 .55rem; color:var(--color-texto); font-size:1rem; line-height:1.2; text-align:left; }
     .ebc-inline p { margin:0; color:rgba(var(--st-ink-rgb), 0.76); font-size:.78rem; line-height:1.35; }
     .comparison-shell { width:min(1120px, calc(100vw - 3rem)); margin:7rem 0 0 50%; transform:translateX(-50%); overflow:hidden; isolation:isolate; }
-    .comparison-labels { grid-column:1 / -1; display:flex; justify-content:space-between; gap:1rem; padding:1rem 1.25rem .75rem; color:var(--color-acento); font-weight:900; text-transform:uppercase; font-size:.78rem; letter-spacing:.08em; background:var(--color-superficie); }
+    .comparison-labels { grid-column:1 / -1; display:flex; justify-content:space-between; gap:1rem; padding:1rem 1.25rem .75rem; color:var(--color-acento); font-weight:900; text-transform:none; font-size:.78rem; letter-spacing:0; background:var(--color-superficie); }
     .comparison-frame { --split:50%; --split-negative:-50%; --frame-width:1120px; position:relative; width:100%; overflow:hidden; border-radius:8px; display:grid; grid-template-columns: var(--split) minmax(0, 1fr); align-items:start; border:1px solid rgba(var(--color-acento-rgb), .28); background:var(--color-superficie); }
     .comparison-pane { min-width:0; overflow:hidden; }
     .comparison-pane.old { position:relative; z-index:1; }
@@ -116,7 +116,7 @@
     .comparison-handle span::before, .comparison-handle span::after { content:""; position:absolute; top:50%; width:7px; height:7px; border-top:2px solid var(--st-line); border-left:2px solid var(--st-line); }
     .comparison-handle span::before { left:10px; transform:translateY(-50%) rotate(-45deg); }
     .comparison-handle span::after { right:10px; transform:translateY(-50%) rotate(135deg); }
-    .slot-label { display:inline-block; margin-bottom: .75rem; color: var(--color-acento); font-weight:900; text-transform:uppercase; font-size:.78rem; letter-spacing:.08em; }
+    .slot-label { display:inline-block; margin-bottom: .75rem; color: var(--color-acento); font-weight:900; text-transform:none; font-size:.78rem; letter-spacing:0; }
     .comparison-frame .slot-label { display:none; }
     .old-mockup { filter:none; }
     .text-compare { display:grid; grid-template-columns: 1fr 1fr; gap:1rem; margin-top:1.5rem; }
