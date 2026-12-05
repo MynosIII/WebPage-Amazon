@@ -51,7 +51,7 @@
     .chart-card canvas { width:100%; min-height:270px; }
     .wide-chart canvas { min-height:340px; }
     .full-chart { grid-column:1 / -1; }
-    .visual-card img, .wide-image img { display:block; width:100%; height:auto; border-radius:6px; border:1px solid rgba(255,255,255,.08); background:#fff; }
+    .visual-card img, .wide-image img { display:block; width:100%; height:auto; border-radius:6px; border:1px solid rgba(var(--st-ink-rgb), 0.08); background:#fff; }
     .visual-card p, .logic-grid p, .results-grid p { margin:0; color:var(--color-texto-sec); font-size:.92rem; line-height:1.45; }
     .wide-image { margin-top:2rem; background:var(--color-superficie); border:1px solid rgba(var(--color-acento-rgb), .18); border-radius:8px; padding:1rem; }
     .hero-proof { margin-top:3rem; }
@@ -66,7 +66,7 @@
     .chart-modal-panel { position:relative; width:min(1120px, 94vw); height:min(720px, 84vh); background:var(--color-superficie); border:1px solid rgba(var(--color-acento-rgb), .35); border-radius:8px; padding:1.5rem; box-shadow:0 22px 70px rgba(0,0,0,.45); }
     .chart-modal-panel h3 { margin:0 3rem 1rem 0; text-align:left; font-size:1.25rem; }
     .chart-modal-panel canvas { width:100% !important; height:calc(100% - 3rem) !important; }
-    .chart-modal-close { position:absolute; top:1rem; right:1rem; width:2.25rem; height:2.25rem; border:1px solid rgba(255,255,255,.16); border-radius:999px; background:#111; color:var(--color-texto); font-size:1.35rem; line-height:1; cursor:pointer; }
+    .chart-modal-close { position:absolute; top:1rem; right:1rem; width:2.25rem; height:2.25rem; border:1px solid rgba(var(--st-ink-rgb), 0.16); border-radius:999px; background:var(--st-surface-2); color:var(--color-texto); font-size:1.35rem; line-height:1; cursor:pointer; }
     body.chart-modal-open { overflow:hidden; }
     @media (max-width:992px) {
       .kpi-strip, .logic-grid, .results-grid, .chart-grid, .case-grid, .case-grid.reverse { grid-template-columns:1fr; }
@@ -78,10 +78,11 @@
 </head>
 <body>
 <header class="global-nav" data-global-nav>
+  <script>try{var t=localStorage.getItem('mg-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
   <div class="global-nav__badge">
-    <a class="global-nav__logo" href="/">Matías Gaglio.</a>
+    <a class="global-nav__logo" href="/">Matías Gaglio</a>
     <button class="global-nav__toggle" type="button" aria-controls="global-menu" aria-expanded="false" aria-label="Abrir menú" data-global-nav-toggle><span></span><span></span><span></span></button>
-    <nav class="global-nav__menu" id="global-menu" aria-label="Navegación principal" data-global-nav-menu><ul><li><a href="/">Inicio</a></li><li><a href="/catalog.html?section=all">Explorar trabajo</a></li><li><a href="/about.html">Sobre mí</a></li><li><a href="/cv-es.html">CV</a></li><li><a href="/contact.html">Contacto</a></li><li class="global-nav__locale"><a href="BI-case-2-en.html" hreflang="en" aria-label="View in English">EN</a></li></ul></nav>
+    <nav class="global-nav__menu" id="global-menu" aria-label="Navegación principal" data-global-nav-menu><ul><li><a href="/">Inicio</a></li><li><a href="/catalog.html?section=all">Explorar trabajo</a></li><li><a href="/about.html">Sobre mí</a></li><li><a href="/cv-es.html">CV</a></li><li><a href="/contact.html">Contacto</a></li><li class="global-nav__theme"><button type="button" data-theme-toggle><span aria-hidden="true">◐</span> <span data-theme-label>Modo oscuro</span></button></li><li class="global-nav__locale"><a href="BI-case-2-en.html" hreflang="en" aria-label="View in English">EN</a></li></ul></nav>
   </div>
 </header>
 
