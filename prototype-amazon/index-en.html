@@ -33,6 +33,7 @@
   <script src="i18n.js?v=20260903b" defer></script>
   <script src="script.js?v=20260903b" defer></script>
   <script src="../software-stack.js?v=20260903b" defer></script>
+  <script src="/prototype-amazon/studio-3d.js?v=20261205a" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://matiasgaglio.com/index-en.html#profile-page","url":"https://matiasgaglio.com/index-en.html","name":"Matías Gaglio | Amazon Sales Manager · Ecommerce & BI","description":"Amazon Sales Manager at Revolution Supply Co. Amazon PPC, listing SEO, Business Intelligence (Power BI, SQL, Excel) and content for ecommerce growth.","inLanguage":"en","mainEntity":{"@type":"Person","@id":"https://matiasgaglio.com/#matias-gaglio","name":"Matías Gaglio","url":"https://matiasgaglio.com/","email":"mailto:matiasignaciogaglio@gmail.com","sameAs":["https://linkedin.com/in/matiasignaciogaglio","https://github.com/MynosIII"],"jobTitle":"Amazon Sales Manager","knowsAbout":["Amazon Seller Central","Amazon Ads","Amazon PPC","Amazon SEO","Listing optimization","Ecommerce strategy","Business Intelligence","Power BI","SQL","Excel","Python","Data analysis","Conversion rate optimization","Voice of Customer research","Creative direction","Political research"],"description":"Amazon Sales Manager and ecommerce and Business Intelligence analyst who connects data, performance and creative systems.","worksFor":{"@type":"Organization","name":"Revolution Supply Co."},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Buenos Aires"},"address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"}}}</script>
 </head>
 <body>
@@ -91,6 +92,42 @@
         <div class="sponsored-banner__actions"><a class="primary-action" href="https://calendar.app.google/UyiMPukNRaHi2HhD7" data-booking-link>Book a call</a><a class="banner-secondary" href="#casos">Explore my work</a></div>
       </div>
       <div class="sponsored-banner__media"><img src="../Caso1_plot.jpeg" width="794" height="352" alt="Panel de Amazon Ads con inversión, ventas, clics y ROAS del período analizado" loading="eager" decoding="async"></div>
+    </section>
+
+    <section class="studio-3d app-width" id="estudio-3d" aria-labelledby="studio-3d-title" data-studio-root>
+      <div class="studio-3d__copy">
+        <p class="path-label">Live 3D studio</p>
+        <h2 id="studio-3d-title">A real 3D model, rendered in your browser.</h2>
+        <p>A complete wheel with an alloy rim, a treaded tire, a drilled brake disc and caliper, plus the M14×1.5 spike lug nuts I modeled in Blender. PBR materials, reflections and shadows are computed in real time: spin it, zoom in and take it apart.</p>
+        <p>It is the same technique I use for product configurators, listing images and A+ content without depending on a photo shoot.</p>
+        <div class="studio-3d__controls">
+          <div class="studio-3d__group" role="group" aria-labelledby="studio-nut-label">
+            <p class="studio-3d__label" id="studio-nut-label">Lug nuts</p>
+            <button type="button" data-studio-nut="chrome" aria-pressed="true"><span class="studio-3d__swatch studio-3d__swatch--chrome" aria-hidden="true"></span>Chrome</button>
+            <button type="button" data-studio-nut="black" aria-pressed="false"><span class="studio-3d__swatch studio-3d__swatch--black" aria-hidden="true"></span>Black</button>
+            <button type="button" data-studio-nut="gold" aria-pressed="false"><span class="studio-3d__swatch studio-3d__swatch--gold" aria-hidden="true"></span>Gold</button>
+            <button type="button" data-studio-nut="red" aria-pressed="false"><span class="studio-3d__swatch studio-3d__swatch--red" aria-hidden="true"></span>Red</button>
+          </div>
+          <div class="studio-3d__group" role="group" aria-labelledby="studio-rim-label">
+            <p class="studio-3d__label" id="studio-rim-label">Rim</p>
+            <button type="button" data-studio-rim="silver" aria-pressed="false"><span class="studio-3d__swatch studio-3d__swatch--silver" aria-hidden="true"></span>Silver</button>
+            <button type="button" data-studio-rim="graphite" aria-pressed="true"><span class="studio-3d__swatch studio-3d__swatch--graphite" aria-hidden="true"></span>Graphite</button>
+            <button type="button" data-studio-rim="black" aria-pressed="false"><span class="studio-3d__swatch studio-3d__swatch--black" aria-hidden="true"></span>Black</button>
+          </div>
+          <div class="studio-3d__actions">
+            <button type="button" class="studio-3d__primary" data-studio-explode aria-pressed="false">Take the wheel apart</button>
+            <button type="button" data-studio-wire aria-pressed="false">Show the mesh</button>
+          </div>
+        </div>
+        <p class="studio-3d__meta"><span data-studio-stats>WebGL · three.js · Blender</span></p>
+      </div>
+      <div class="studio-3d__stage" data-studio-3d data-state="idle">
+        <canvas tabindex="0"></canvas>
+        <p class="studio-3d__status" data-studio-status aria-live="polite">Preparing the 3D studio…</p>
+        <p class="studio-3d__hint studio-3d__hint--pointer" aria-hidden="true">Drag to rotate · click and scroll to zoom</p>
+        <p class="studio-3d__hint studio-3d__hint--touch" aria-hidden="true">Swipe to rotate · pinch to zoom</p>
+        <p class="studio-3d__fallback">Your browser does not support WebGL, so it cannot show the live 3D model.</p>
+      </div>
     </section>
 
     <section class="portfolio-market app-width" id="casos" aria-labelledby="results-title">

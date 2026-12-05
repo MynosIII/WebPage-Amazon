@@ -32,6 +32,7 @@
   <script src="i18n.js?v=20260903b" defer></script>
   <script src="script.js?v=20260903b" defer></script>
   <script src="../software-stack.js?v=20260903b" defer></script>
+  <script src="/prototype-amazon/studio-3d.js?v=20261205a" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://matiasgaglio.com/#profile-page","url":"https://matiasgaglio.com/","name":"Matías Gaglio | Amazon Sales Manager · Ecommerce y BI","description":"Amazon Sales Manager en Revolution Supply Co. Amazon PPC, SEO de listings, Business Intelligence (Power BI, SQL, Excel) y contenido para crecer en ecommerce.","inLanguage":"es","mainEntity":{"@type":"Person","@id":"https://matiasgaglio.com/#matias-gaglio","name":"Matías Gaglio","url":"https://matiasgaglio.com/","email":"mailto:matiasignaciogaglio@gmail.com","sameAs":["https://linkedin.com/in/matiasignaciogaglio","https://github.com/MynosIII"],"jobTitle":"Amazon Sales Manager","knowsAbout":["Amazon Seller Central","Amazon Ads","Amazon PPC","Amazon SEO","Listing optimization","Ecommerce strategy","Business Intelligence","Power BI","SQL","Excel","Python","Data analysis","Conversion rate optimization","Voice of Customer research","Creative direction","Political research"],"description":"Amazon Sales Manager y analista de ecommerce y Business Intelligence que conecta datos, rendimiento y sistemas creativos.","worksFor":{"@type":"Organization","name":"Revolution Supply Co."},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universidad de Buenos Aires"},"address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"}}}</script>
 </head>
 <body>
@@ -90,6 +91,42 @@
         <div class="sponsored-banner__actions"><a class="primary-action" href="https://calendar.app.google/UyiMPukNRaHi2HhD7" data-booking-link>Agendar una reunión</a><a class="banner-secondary" href="#casos">Explorar mi trabajo</a></div>
       </div>
       <div class="sponsored-banner__media"><img src="../Caso1_plot.jpeg" width="794" height="352" alt="Panel de Amazon Ads con inversión, ventas, clics y ROAS del período analizado" loading="eager" decoding="async"></div>
+    </section>
+
+    <section class="studio-3d app-width" id="estudio-3d" aria-labelledby="studio-3d-title" data-studio-root>
+      <div class="studio-3d__copy">
+        <p class="path-label">Estudio 3D en vivo</p>
+        <h2 id="studio-3d-title">Un modelo 3D real, renderizado en tu navegador.</h2>
+        <p>Una rueda completa con llanta de aleación, neumático con banda de rodamiento, disco perforado y caliper, más las tuercas spike M14×1.5 que modelé en Blender. Materiales PBR, reflejos y sombras se calculan en tiempo real: girala, acercate y desarmala.</p>
+        <p>Es la misma técnica que uso para configuradores de producto, imágenes de listing y contenido A+ sin depender de una sesión de fotos.</p>
+        <div class="studio-3d__controls">
+          <div class="studio-3d__group" role="group" aria-labelledby="studio-nut-label">
+            <p class="studio-3d__label" id="studio-nut-label">Tuercas</p>
+            <button type="button" data-studio-nut="chrome" aria-pressed="true"><span class="studio-3d__swatch studio-3d__swatch--chrome" aria-hidden="true"></span>Cromo</button>
+            <button type="button" data-studio-nut="black" aria-pressed="false"><span class="studio-3d__swatch studio-3d__swatch--black" aria-hidden="true"></span>Negro</button>
+            <button type="button" data-studio-nut="gold" aria-pressed="false"><span class="studio-3d__swatch studio-3d__swatch--gold" aria-hidden="true"></span>Dorado</button>
+            <button type="button" data-studio-nut="red" aria-pressed="false"><span class="studio-3d__swatch studio-3d__swatch--red" aria-hidden="true"></span>Rojo</button>
+          </div>
+          <div class="studio-3d__group" role="group" aria-labelledby="studio-rim-label">
+            <p class="studio-3d__label" id="studio-rim-label">Llanta</p>
+            <button type="button" data-studio-rim="silver" aria-pressed="false"><span class="studio-3d__swatch studio-3d__swatch--silver" aria-hidden="true"></span>Plata</button>
+            <button type="button" data-studio-rim="graphite" aria-pressed="true"><span class="studio-3d__swatch studio-3d__swatch--graphite" aria-hidden="true"></span>Grafito</button>
+            <button type="button" data-studio-rim="black" aria-pressed="false"><span class="studio-3d__swatch studio-3d__swatch--black" aria-hidden="true"></span>Negro</button>
+          </div>
+          <div class="studio-3d__actions">
+            <button type="button" class="studio-3d__primary" data-studio-explode aria-pressed="false">Desarmar la rueda</button>
+            <button type="button" data-studio-wire aria-pressed="false">Ver la malla</button>
+          </div>
+        </div>
+        <p class="studio-3d__meta"><span data-studio-stats>WebGL · three.js · Blender</span></p>
+      </div>
+      <div class="studio-3d__stage" data-studio-3d data-state="idle">
+        <canvas tabindex="0"></canvas>
+        <p class="studio-3d__status" data-studio-status aria-live="polite">Preparando el estudio 3D…</p>
+        <p class="studio-3d__hint studio-3d__hint--pointer" aria-hidden="true">Arrastrá para girar · clic y rueda para acercar</p>
+        <p class="studio-3d__hint studio-3d__hint--touch" aria-hidden="true">Deslizá para girar · pellizcá para acercar</p>
+        <p class="studio-3d__fallback">Tu navegador no tiene WebGL, así que no puede mostrar el modelo 3D en vivo.</p>
+      </div>
     </section>
 
     <section class="portfolio-market app-width" id="casos" aria-labelledby="results-title">
