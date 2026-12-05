@@ -218,6 +218,7 @@
     ,'Preparando el estudio 3D…': 'Preparing the 3D studio…'
     ,'Arrastrá para girar · clic y rueda para acercar': 'Drag to rotate · click and scroll to zoom'
     ,'Deslizá para girar · pellizcá para acercar': 'Swipe to rotate · pinch to zoom'
+    ,'Cargar el modelo 3D': 'Load the 3D model'
     ,'Tu navegador no tiene WebGL, así que no puede mostrar el modelo 3D en vivo.': 'Your browser does not support WebGL, so it cannot show the live 3D model.'
   };
 
